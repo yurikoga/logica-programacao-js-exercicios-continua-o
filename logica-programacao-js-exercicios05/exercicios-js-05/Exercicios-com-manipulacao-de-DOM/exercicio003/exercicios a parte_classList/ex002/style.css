@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+#botao {
+    padding: 36px;
+    border: none;
+    border-radius: 30px;
+
+    font-size: 60px;
+    font-weight: 700;
+
+/*     background-color: rgb(141, 140, 140); */
+    box-shadow: 10px 10px 0px 0px black;
+}
+
+.ativo {
+    padding: 36px;
+    border: none;
+    border-radius: 30px;
+
+    font-size: 60px;
+    font-weight: 700;
+    color: #ffff;
+
+    background-color: rgb(248, 60, 60);
+    box-shadow: 10px 10px 0px 0px black;
+}

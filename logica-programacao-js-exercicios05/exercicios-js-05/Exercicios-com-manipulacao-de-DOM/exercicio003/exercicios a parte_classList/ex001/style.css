@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+.oculto{
+    display: none;
+}
+
+#bloco{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    margin: 30px;
+
+    & p{
+        width: 100vh;
+        line-height: 1.6; /* espaçamento entre as linhas */
+    }
+
+    & #btn{
+        height: 50px;
+        width: 150px;
+        border-radius: 30px;
+        border: none;
+        background-color: steelblue;
+        font-weight: 700;
+    }
+}

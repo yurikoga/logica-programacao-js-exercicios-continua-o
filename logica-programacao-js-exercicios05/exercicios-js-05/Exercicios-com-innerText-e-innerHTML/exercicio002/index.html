@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercicios com innerText e innerHTML - Mensagem com Estilo</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            text-decoration: none;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        #caixa {
+            display: flex;
+            flex-direction: column;
+            width: fit-content;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+
+            background-color: rgb(131, 131, 131);
+            border-radius: 18px;
+
+            & form {
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+                padding: 15px 15px 1px 15px;
+
+                & #campo_texto {
+                    font-size: 30px;
+                    text-align: center;
+                }
+
+                & #botao {
+                    font-size: 30px;
+                    text-align: center;
+                }
+            }
+
+            & #view {
+                color: aliceblue;
+                font-size: 50px;
+                padding-bottom: 15px;
+
+                display: flex;
+                flex-direction: column;
+                gap: 5px;
+
+                justify-content: center;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="caixa">
+        <form>
+            <input type="text" id="campo_texto" placeholder="Digite um texto">
+            <input type="button" value="Clique" id="botao">
+        </form>
+        <p id="view"></p>
+
+    </div>
+    <script src="./script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercicios com Var, Const e Classes - Botão Ativar</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            text-decoration: none;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            gap: 20px;
+
+
+            & .ativo {
+                font-weight: 900;
+                font-size: 30px;
+                color: red;
+            }
+
+            button, p {
+                font-weight: 600;
+                font-size: 25px;
+                color: rgb(0, 38, 255);
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+    <button id="botao">Clique Aqui</button>
+    <p id="texto">AQUI</p>
+
+    <script>
+        const btn = document.querySelector('#botao')
+        const paragrafo = document.querySelector('#texto')
+
+        btn.addEventListener('click', () => {
+
+            if (paragrafo.classList.toggle('ativo')) {
+                paragrafo.innerHTML = 'Olha'
+            } else {
+                paragrafo.innerHTML = 'AQUI'
+            }
+        })
+
+    </script>
+</body>
+
+</html>
